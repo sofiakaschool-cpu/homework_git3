@@ -5,4 +5,4 @@ def fib(n):
         a, b = b, a + b
     return a
 
-print("The result of fibonacci sequence is: ", fib(20))
+print("Output created using fibonacci sequence with input 15 is: ", fib(15))
